@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6%;
+  background: white;
+}
+
+.logo {
+  color: #087f8c;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 25px;
+  left: 0;
+  width: 200px;
+  background: white;
+  padding: 15px;
+  box-shadow: 0 5px 15px #0002;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.dropdown-menu p:hover {
+  color: #087f8c;
+}
+
+.nav-btn {
+  background: #087f8c;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
